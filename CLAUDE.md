@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Guidance for AI assistants (and future me) working in this repository.
+Guidance for AI assistants (and future me) working in this repository. For the latest session log, decisions and open items, read `HANDOFF.md` first.
 
 ## What this repo is
 
@@ -26,7 +26,7 @@ python3 -B -m http.server 8080 --bind 127.0.0.1
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Homepage: hero → selected work → capabilities (`#skills`) → journey (`#experience`) → about → credentials → GitHub strip → contact |
+| `index.html` | Homepage: hero → selected work → capabilities (`#skills`) → journey (`#experience`) → about → credentials → contact |
 | `projects.html` | Project archive with case studies and category filters |
 | `style.css` | All styles for every page. Formatted one declaration per line (2-space indent); keep it that way so diffs stay readable |
 | `main.js` | Progressive enhancement only: theme toggle, mobile menu, scroll reveals, active nav link, project filters, footer year |
@@ -34,7 +34,7 @@ python3 -B -m http.server 8080 --bind 127.0.0.1
 | `apple-touch-icon.png` | 180×180 iOS icon rendered from `favicon.svg` (full-bleed, no rounded corners; iOS rounds it). Regenerate if the favicon changes |
 | `.github/workflows/site-checks.yml` | CI: fails if `CNAME` is missing/wrong, and runs a link checker (lychee) on push, PRs and weekly |
 | `cv/index.html` | The CV as a web page (`/cv/`, `noindex`) and the **source of the PDF**. Self-contained styles in the site's look; screen view has a Download button |
-| `assets/Pavithran-M-CV.pdf` | One-page A4 CV, linked as "Download CV" in the homepage hero and "CV (PDF)" in both contact sections |
+| `assets/Pavithran-M-CV.pdf` | Two-page A4 CV, linked from the nav (CV), the CV strip and "CV (PDF)" in both contact sections. Not in the hero (removed in the unslop pass) |
 | `support.html` | "Support my dream" page: the dream, what support pays for, and the Razorpay link (`https://razorpay.me/@pavithranm`). Linked from the main nav ("Donate" with a hand-holding-heart icon) and every page footer |
 | `visit-counter.js` | Visit counter (loaded on every page and the CV). One visit per device per day (Asia/Kolkata) via Supabase RPC `record_visit` / `get_visit_count`. Device = random UUID in localStorage `pm_visitor`; `pm_visit_day` stops repeat calls. Skips localhost/file:// and bots; hides itself on any error. Footer shows it via `[data-visit-count]`. Uses the Supabase **publishable** key only |
 | `privacy-policy.html` | Privacy policy for **this website** (uses `style.css`, `.legal` styles). Linked as "Privacy" in every page footer. If you add analytics, a form, embeds or any third-party script, update it and its "Last updated" date first. |
@@ -53,12 +53,12 @@ python3 -B -m http.server 8080 --bind 127.0.0.1
 - **No GitHub profile or source-code links** on the site or CV (no `github.com/...` repo links, no "View source", no GitHub in `sameAs`). Source repos are public, including client work, so the site points to live apps only. **Also no `pavithran-p12.github.io` links**: they reveal the GitHub username. Only projects on their own domains (client sites, pavithranm.in) are shown. The privacy policy's links to GitHub's own documentation stay, because they explain the hosting.
 - **Link to files, not folders**: use `cv/index.html`, never `cv/`. A folder link works on GitHub Pages but shows a file listing when the site is opened locally from disk.
 - The main nav on every page is: Work · About · Journey · CV · Donate (hand-holding-heart icon, to `support.html`) · Say hello. Keep it in sync across `index.html`, `projects.html`, `privacy-policy.html`, `support.html` and `404.html`.
-- **Keep legacy anchors working**: `#projects`, `#skills`, `#experience`, `#about`, `#certifications`, `#awards`, `#stats`, `#contributions`, `#contact`, and the project IDs on `projects.html`: `#frameoflove`, `#thirdspace`, `#smartkids`, `#p12vizha`, `#portfolio`.
+- **Keep legacy anchors working**: `#projects`, `#skills`, `#experience`, `#about`, `#certifications`, `#awards`, `#stats`, `#contributions`, `#contact`, and the project IDs on `projects.html`: `#thirdspacebylosh`, `#p12vizha`, `#thirdspace`, `#urbanair`, `#smartkids`, `#frameoflove`, `#portfolio`.
 - **Project visuals are hand-built HTML/SVG "interface studies"**, labelled as such. They are not screenshots or live data — don't caption them as real.
 - **Every mockup is a link to the live site** (new tab, `target="_blank" rel="noopener noreferrer"`, an `aria-label` saying where it goes), on both the homepage and the projects page. The "Behind the build" links go to the case studies.
-- **Client work:** ThirdSpace Play (tournament.pavithranm.in, a badminton tournament platform, project 02, `.tsp-*` mockup with made-up team labels, never real player names) sits alongside Frame OF Love.
-- **Smart Kids** (smartkids.pavithranm.in, client, project 03, `.skc-*` mockup, no children's photos or client logo) and **p12Vizha** (p12vizha.vercel.app, own product from the Meta hackathon, project 04 on the projects page only, `.viz-*` mockup). The homepage shows all four (Frame OF Love, ThirdSpace Play, Smart Kids, p12Vizha) as `.work-card`s in a two-column `.work-grid`, aligned in rows (no diagonal offset); one column below 900px.
-- **Client work (Frame OF Love, frameoflove.co.in)** is project 01 and the first featured block on the homepage. Its mockup (`.fol-*` classes, end of `style.css`) uses gradient placeholders, not the client's photos — don't copy the studio's images into this repo. Its footer credits "P12" with a link back here.
+- **ThirdSpace Play** (tournament.pavithranm.in, badminton tournament platform, `.tsp-*` mockup) uses made-up team labels, never real player names.
+- **Projects (homepage `.work-grid` and projects page, ordered by complexity):** 01 Thirdspace by Losh (thirdspacebylosh.in, client, `.tsl-*` Riso Zine mockup) · 02 p12Vizha (p12vizha.vercel.app, own product, `.pvz-*` warm-paper mockup) · 03 ThirdSpace Play (`.tsp-*`) · 04 Urban Air Quality Assistant (PromptWars #68 of 57,420, `.uaq-*`; its live app is on github.io, so it has **no link**: "Live demo available on request") · 05 Smart Kids (`.skc-*`) · 06 Frame OF Love (`.fol-*`) · 07 this portfolio (projects page only). Mockups use made-up sample data, never real customers' names or photos.
+- **Frame OF Love (frameoflove.co.in)** is project 06. Its mockup (`.fol-*` classes, end of `style.css`) uses gradient placeholders, not the client's photos — don't copy the studio's images into this repo. Its footer credits "P12" with a link back here.
 
 ## Theming
 
@@ -68,7 +68,10 @@ python3 -B -m http.server 8080 --bind 127.0.0.1
 
 ## Text size
 
-- Readable text has a floor of **11px** (mono uppercase labels) and **12px** (everything else), including inside media queries.
+- Reading text (project descriptions, experience, about, case-study notes) is **15px** with line-height 1.7 and a max width of **66ch**; capability and contact blurbs 14px (see "Readability pass" at the end of `style.css`).
+- Copy style: plain and specific (numbers, names, what it does), no slogan triplets or puffed-up words like "business-critical", "enterprise-grade", "seamless", "robust".
+- Readable text has a floor of **11px** (mono labels) and **12px** (everything else), including inside media queries.
+- **unslop rules (heydamir/unslop, polish mode, Nov 2026):** labels in sentence case (no `text-transform: uppercase`, tracking ~.01em), serif accent words in headings set upright (no italic), hero has one primary + one secondary action, no glows/gradient text/looping motion, spacing on a 4px grid. Client-brand logos inside mockups are exempt.
 - Smaller sizes are only OK inside the decorative, `aria-hidden` project mockups (`.visual-topline`, `.mock-label`, `.calendar-*`, `.weather-forecast`, `.workflow-line`, etc.), which are illustrations.
 
 ## Things that are duplicated (edit in every place)
@@ -112,9 +115,11 @@ When changing any of these, grep both files and update both.
 
 ## Updating the CV
 
-1. Edit `cv/index.html` (content and styles live there). Keep it to **one A4 page** and keep the text real (no images of text) so applicant-tracking systems can read it.
+- Source of truth for CV wording: the Claude Doc "Pavithran M — CV (Full Stack .NET Developer)". `cv/index.html` mirrors it in the site's style (2 A4 pages), minus the GitHub link, and lists only the **four strongest projects** (Thirdspace by Losh, p12Vizha, ThirdSpace Play, Urban Air Quality); the rest live on the portfolio.
+
+1. Edit `cv/index.html` (content and styles live there). Keep it to **two A4 pages** at most and keep the text real (no images of text) so applicant-tracking systems can read it.
 2. Regenerate the PDF: open `cv/index.html` from a local server in Chrome → Print → Save as PDF, paper **A4**, margins **None**, **Background graphics** on. Save over `assets/Pavithran-M-CV.pdf`.
-3. Check it's still one page and that the site's experience section and the CV agree (dates, titles, awards).
+3. Check it's still two pages and that the site's experience section and the CV agree (dates, titles, awards).
 
 ## Deploying
 

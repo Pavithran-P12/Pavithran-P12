@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pavithran M — CV</title>
-  <meta name="description" content="CV of Pavithran M, full-stack .NET and Angular developer in Chennai.">
+  <meta name="description" content="CV of Pavithran M, Full Stack .NET Developer (C#, ASP.NET Core, Angular, SQL Server) in Chennai.">
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://pavithranm.in/cv/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
@@ -13,10 +13,10 @@
     @font-face{font-family:Manrope;src:url('../assets/manrope-latin.woff2') format('woff2');font-weight:400 800;font-display:swap}
     @font-face{font-family:'DM Mono';src:url('../assets/dm-mono-latin.woff2') format('woff2');font-weight:400;font-display:swap}
     :root{--paper:#fff;--bg:#f6f4ee;--text:#262923;--muted:#5d5f57;--line:#dcdcd2;--accent:#b74624;--sans:Manrope,'Segoe UI',sans-serif;--mono:'DM Mono',Consolas,monospace;--serif:Georgia,'Times New Roman',serif}
-    @page{size:A4;margin:0}
+    @page{size:A4;margin:12mm 14mm 11mm}
     *{box-sizing:border-box}
     html{background:var(--bg)}
-    body{margin:0;font-family:var(--sans);color:var(--text);font-size:8.2pt;line-height:1.42;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    body{margin:0;font-family:var(--sans);color:var(--text);font-size:9pt;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
     a{color:inherit;text-decoration:none}
     h1,h2,h3,p,ul{margin:0}
     .toolbar{max-width:210mm;margin:24px auto 0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-inline:4px;font-family:var(--mono);font-size:12px}
@@ -24,44 +24,44 @@
     .toolbar a:hover{background:var(--accent)}
     .toolbar .back{background:none;color:var(--text);padding-inline:0}
     .toolbar .back:hover{background:none;text-decoration:underline}
-    .sheet{width:210mm;min-height:297mm;margin:16px auto 40px;background:var(--paper);padding:11mm 13mm 7.5mm;box-shadow:0 10px 40px #2629231a;display:flex;flex-direction:column}
+    .sheet{width:210mm;margin:16px auto 40px;background:var(--paper);padding:12mm 14mm 11mm;box-shadow:0 10px 40px #2629231a;display:flex;flex-direction:column}
     .eyebrow,.label,.meta,.contact,.footer{font-family:var(--mono);letter-spacing:.04em}
     header{display:grid;grid-template-columns:1fr auto;gap:8mm;align-items:end;padding-bottom:4mm;border-bottom:1px solid var(--text)}
-    .eyebrow{font-size:7pt;text-transform:uppercase;color:var(--muted);margin-bottom:2mm}
-    h1{font-size:30pt;font-weight:500;letter-spacing:-.06em;line-height:1}
+    .eyebrow{font-size:7.4pt;letter-spacing:.01em;color:var(--muted);margin-bottom:2mm}
+    h1{font-size:32pt;font-weight:500;letter-spacing:-.06em;line-height:1}
     .accent{color:var(--accent)}
     .role{font-family:var(--mono);font-size:9pt;color:var(--accent);margin-top:2.5mm}
-    .contact{list-style:none;padding:0;font-size:7.1pt;line-height:1.7;text-align:right}
-    section{display:grid;grid-template-columns:27mm 1fr;gap:4mm;padding-block:2.9mm;border-bottom:1px solid var(--line)}
+    .contact{list-style:none;padding:0;font-size:7.4pt;line-height:1.7;text-align:right}
+    section{display:grid;grid-template-columns:28mm 1fr;gap:4mm;padding-block:3.6mm;border-bottom:1px solid var(--line)}
     section:last-of-type{border-bottom:0}
-    .label{font-size:7pt;text-transform:uppercase;color:var(--muted);padding-top:.6mm}
+    .label{font-size:7.4pt;letter-spacing:.01em;color:var(--muted);padding-top:.6mm}
     .label b{display:block;font-weight:400;color:var(--accent)}
-    .summary{font-size:8.8pt;line-height:1.5}
+    .summary{font-size:9pt;line-height:1.55;max-width:142mm}.summary+.summary{margin-top:1.6mm}
     .summary em{font-family:var(--serif);font-size:9.3pt}
-    .job+.job{margin-top:2.6mm}
+    .job+.job{margin-top:4mm}.job-head,.stack{break-after:avoid}ul.points li{break-inside:avoid}
     .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:4mm}
-    h3{font-size:9.8pt;font-weight:600;letter-spacing:-.02em}
+    h3{font-size:10.5pt;font-weight:600;letter-spacing:-.02em}
     h3 span{font-weight:400;color:var(--muted)}
-    .meta{font-size:7.3pt;color:var(--muted);white-space:nowrap}
-    .stack{font-family:var(--mono);font-size:6.9pt;color:var(--accent);margin:.4mm 0 .8mm}
-    ul.points{padding-left:3.6mm}
-    ul.points li{padding-left:.8mm;margin-top:.3mm}
+    .meta{font-size:7.4pt;color:var(--muted);white-space:nowrap}
+    .stack{font-family:var(--mono);font-size:7.4pt;color:var(--accent);margin:.6mm 0 1mm}
+    ul.points{padding-left:3.6mm;max-width:142mm}
+    ul.points li{padding-left:.8mm;margin-top:.8mm}
     ul.points li::marker{color:var(--accent);content:'— '}
-    .side{display:grid;grid-template-columns:1fr 1fr;gap:2mm 6mm}
-    .side h3{font-size:8.9pt}
-    .side p{color:var(--muted);font-size:7.7pt;line-height:1.4;margin-top:.3mm}
-    .side .link{font-family:var(--mono);font-size:7pt;color:var(--accent)}
-    dl.skills{display:grid;grid-template-columns:18mm 1fr;gap:.6mm 3mm;margin:0}
-    dl.skills dt{font-family:var(--mono);font-size:6.9pt;text-transform:uppercase;color:var(--muted);padding-top:.4mm}
+    .side{display:grid;grid-template-columns:1fr 1fr;gap:3mm 6mm}.side>div{break-inside:avoid}
+    .side h3{font-size:10pt}
+    .side p{color:var(--text);font-size:8.6pt;line-height:1.5;margin-top:.6mm}.more{grid-column:1/-1;font-family:var(--mono);font-size:7.4pt;color:var(--muted)}
+    .side .link{display:inline-block;margin-top:.6mm;font-family:var(--mono);font-size:7.4pt;color:var(--accent)}
+    dl.skills{display:grid;grid-template-columns:24mm 1fr;gap:1mm 3mm;margin:0}
+    dl.skills dt{font-family:var(--mono);font-size:7.4pt;letter-spacing:.01em;color:var(--muted);padding-top:.4mm}
     dl.skills dd{margin:0}
     .two{display:grid;grid-template-columns:1.1fr 1fr;gap:6mm}
-    .two h3{font-size:8.8pt;margin-bottom:.5mm}
+    .two h3{font-size:10pt;margin-bottom:.5mm}
     .plain{list-style:none;padding:0}
     .plain li{display:flex;justify-content:space-between;gap:3mm;padding-block:.25mm;border-bottom:1px dotted var(--line)}
     .plain li:last-child{border-bottom:0}
     .plain .meta{white-space:nowrap}
-    .footer{margin-top:auto;padding-top:3mm;display:flex;justify-content:space-between;font-size:6.8pt;color:var(--muted);border-top:1px solid var(--line)}
-    @media print{html{background:none}.toolbar{display:none}.sheet{margin:0;box-shadow:none}}
+    .footer{margin-top:4mm;padding-top:3mm;display:flex;justify-content:space-between;font-size:7.4pt;color:var(--muted);border-top:1px solid var(--line)}
+    @media print{html{background:none}.toolbar{display:none}.sheet{width:auto;margin:0;padding:0;box-shadow:none}section{break-inside:auto}dl.skills,.two{break-inside:avoid}}
     @media screen and (max-width:820px){.sheet{width:auto;min-height:0;margin:12px;padding:24px 18px}.toolbar{margin:16px 12px 0}header,section,.side,.two{grid-template-columns:1fr}.contact{text-align:left}h1{font-size:40px}section{gap:6px}.job-head{flex-direction:column;gap:2px}dl.skills{grid-template-columns:1fr}dl.skills dd{margin-bottom:6px}}
   </style>
   <script src="../visit-counter.js" defer></script>
@@ -73,7 +73,7 @@
       <div>
         <p class="eyebrow">Curriculum vitae · 2026</p>
         <h1>Pavithran M<span class="accent">.</span></h1>
-        <p class="role">Full Stack Developer · .NET &amp; Angular · SQL Server</p>
+        <p class="role">Full Stack .NET Developer · C# · ASP.NET Core · Angular · SQL Server</p>
       </div>
       <ul class="contact">
         <li>Chennai, India</li>
@@ -81,70 +81,88 @@
         <li><a href="https://wa.me/919789612615">+91 97896 12615 · WhatsApp</a></li>
         <li><a href="https://pavithranm.in/">pavithranm.in</a></li>
         <li><a href="https://www.linkedin.com/in/pavithranm/">linkedin.com/in/pavithranm</a></li>
-              </ul>
+      </ul>
     </header>
 
     <section aria-labelledby="profile">
       <h2 class="label" id="profile"><b>01</b>Profile</h2>
-      <p class="summary">Full-stack <strong>.NET developer</strong> with <strong>4+ years</strong> of experience delivering enterprise applications to production. At Agilysys I build and release features for hospitality software across <strong>Angular</strong>, <strong>ASP.NET Core Web API</strong> and <strong>SQL Server</strong>, shipped through <strong>Jenkins</strong> CI/CD pipelines to <strong>Rancher</strong>-managed environments, with <strong>Azure</strong> and <strong>GitHub</strong> in the delivery workflow. Strong foundation in database engineering: query optimisation, stored procedures and ETL.</p>
-    </section>
-
-    <section aria-labelledby="experience">
-      <h2 class="label" id="experience"><b>02</b>Experience</h2>
       <div>
-        <article class="job">
-          <div class="job-head"><h3>Agilysys <span>· Software Analyst</span></h3><span class="meta">Dec 2025 – Present · Chennai</span></div>
-          <p class="stack">C# · ASP.NET Core · Angular · TypeScript · SQL Server · Jenkins · Rancher · Azure · GitHub</p>
-          <ul class="points">
-            <li>Deliver end-to-end features for Agilysys hospitality products across <strong>Angular</strong>, <strong>ASP.NET Core Web API</strong> and <strong>SQL Server</strong>, from requirements through production release.</li>
-            <li>Design RESTful APIs in C# with layered controllers, services and DTOs, request validation and centralised error handling, using Entity Framework Core for data access.</li>
-            <li>Build Angular components, services, routing and reactive forms in TypeScript against those APIs.</li>
-            <li>Promote builds through <strong>Jenkins</strong> CI/CD pipelines to <strong>Rancher</strong>-managed environments, and troubleshoot build and deployment failures.</li>
-            <li>Work with <strong>Azure</strong>, Azure DevOps and <strong>Git/GitHub</strong> for source control, pull-request reviews and sprint tracking in an Agile team.</li>
-          </ul>
-        </article>
-        <article class="job">
-          <div class="job-head"><h3>Infosys <span>· Technology Analyst</span></h3><span class="meta">Apr 2022 – Dec 2025 · Coimbatore</span></div>
-          <p class="stack">C# · .NET Framework · ASP.NET · SQL Server · Oracle · PL/SQL · SSIS</p>
-          <ul class="points">
-            <li>Optimised enterprise-scale SQL Server and Oracle databases, improving query performance by <strong>30%</strong>.</li>
-            <li>Developed and maintained .NET (C#, ASP.NET) applications and web services integrated with SQL back ends.</li>
-            <li>Automated recurring operational work with stored procedures, triggers and functions, reducing manual processing by <strong>40%</strong>.</li>
-            <li>Supported large-scale data migration and transformation using SSIS ETL workflows.</li>
-            <li>Built workflow-automation prototypes that reduced turnaround time by <strong>20%</strong>; delivered <strong>95%+</strong> of work on schedule with cross-functional teams.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section aria-labelledby="side">
-      <h2 class="label" id="side"><b>03</b>Selected projects</h2>
-      <div class="side">
-        <div><h3>Frame OF Love <span>· client website</span></h3><p>Production website for a wedding photography studio: service packages, video portfolio, gallery and WhatsApp lead capture. Astro.</p><a class="link" href="https://frameoflove.co.in/">frameoflove.co.in</a></div>
-        <div><h3>ThirdSpace Play <span>· client platform</span></h3><p>Tournament management app for a 103-match, 5-court event: constraint-based scheduling, standings, knockouts and live scoring, with automated tests.</p><a class="link" href="https://tournament.pavithranm.in/">tournament.pavithranm.in</a></div>
-        <div><h3>Smart Kids <span>· client website</span></h3><p>Mobile-first website for an education centre with scroll-driven animation, reduced-motion support and WhatsApp booking. Astro, GSAP, Cloudflare.</p><a class="link" href="https://smartkids.pavithranm.in/">smartkids.pavithranm.in</a></div>
-        <div><h3>p12Vizha <span>· event platform</span></h3><p>Multi-tenant event registration platform: Google sign-in, row-level security, PayPal payments with webhooks and transactional email. Next.js, Supabase.</p><a class="link" href="https://p12vizha.vercel.app/">p12vizha.vercel.app</a></div>
+        <p class="summary">Full Stack .NET Developer with 4.5+ years of building and supporting enterprise applications in C#, ASP.NET Core, Angular and Microsoft SQL Server. At Agilysys I ship monthly releases for Agilysys Spa, the customer-facing booking application that connects to the rest of the Agilysys product suite, through production CI/CD on Azure, Jenkins and Rancher. Before that I spent 3.5+ years in real-time production support at Infosys: incidents, bug fixes and performance tuning under SLA.</p>
+        <p class="summary">I've led feature delivery, mentored new joiners and run client and incident calls. Earlier, I ran a construction business with a team of about 25. I'm looking for a full-stack role that grows into leading a team.</p>
       </div>
     </section>
 
     <section aria-labelledby="skills">
-      <h2 class="label" id="skills"><b>04</b>Skills</h2>
+      <h2 class="label" id="skills"><b>02</b>Skills</h2>
       <dl class="skills">
-        <dt>Backend</dt><dd>C#, ASP.NET Core Web API, .NET Framework, Entity Framework Core, REST API design, web services</dd>
-        <dt>Frontend</dt><dd>Angular, TypeScript, RxJS, JavaScript, HTML, CSS, responsive and accessible UI</dd>
-        <dt>Data</dt><dd>SQL Server, Oracle, PL/SQL, T-SQL, stored procedures, indexing, query tuning, SSIS, PostgreSQL</dd>
-        <dt>DevOps</dt><dd>Jenkins CI/CD, Rancher, Azure, Azure DevOps, Git, GitHub, GitHub Actions</dd>
-        <dt>Practices</dt><dd>Code review, unit and integration testing, release management, Agile/Scrum · Tools: Visual Studio, VS Code, Postman, Jira, ServiceNow</dd>
+        <dt>Backend</dt><dd>C#, .NET 10, ASP.NET Core Web API, .NET Framework, ASP.NET, Entity Framework Core, LINQ, REST API design</dd>
+        <dt>Frontend</dt><dd>Angular 20, TypeScript, RxJS, reactive forms, JavaScript, HTML, CSS, responsive and accessible UI</dd>
+        <dt>Database</dt><dd>Microsoft SQL Server, T-SQL, stored procedures, query tuning, indexing, Oracle, PL/SQL, SSIS, PostgreSQL</dd>
+        <dt>DevOps &amp; Cloud</dt><dd>Azure, Azure DevOps, Jenkins, Rancher, containers, CI/CD, Git, GitHub, GitHub Actions</dd>
+        <dt>Practices</dt><dd>Unit testing, JMeter performance testing, code review, monthly releases, Agile/Scrum, incident management, root cause analysis, mentoring</dd>
+        <dt>Tools</dt><dd>Visual Studio, VS Code, Postman, Jira, ServiceNow</dd>
       </dl>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 class="label" id="experience"><b>03</b>Experience</h2>
+      <div>
+        <article class="job">
+          <div class="job-head"><h3>Agilysys <span>· Software Analyst (Full Stack .NET &amp; Angular)</span></h3><span class="meta">Dec 2025 – Present · Chennai</span></div>
+          <p class="stack">.NET 10 · ASP.NET Core · Angular 20 · SQL Server · Azure · Jenkins · Rancher · JMeter</p>
+          <ul class="points">
+            <li>Ship monthly releases for Agilysys Spa, the customer-facing booking interface that integrates with InfoGenesis POS, Retail, Folio and PMS. Work across the stack, from Angular UI to ASP.NET Core Web API to SQL Server, and write unit tests for each feature before it goes to QA.</li>
+            <li>Led complex business features, including tax exemption and occupancy and utilization calculations: worked out the logic with product and QA, then released them to production.</li>
+            <li>Run and maintain the Jenkins jobs for each release on Azure, fix failing builds, and deploy, verify and roll back services in Rancher.</li>
+            <li>Scale containers in Rancher with QA for regression and JMeter performance runs, so performance problems show up before release.</li>
+            <li>Build REST APIs in C# on .NET 10 (controllers, services, DTOs, validation, centralised error handling) with Entity Framework Core.</li>
+            <li>Build Angular 20 components, services, routing and reactive forms in TypeScript and RxJS.</li>
+            <li>Write and tune SQL Server queries, stored procedures and schema changes, and review teammates' pull requests on Azure DevOps and Git.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-head"><h3>Infosys <span>· Technology Analyst</span></h3><span class="meta">Apr 2022 – Dec 2025 · Coimbatore</span></div>
+          <p class="stack">C# · ASP.NET · .NET Framework · SQL Server · Oracle · PL/SQL · SSIS · ServiceNow</p>
+          <ul class="points">
+            <li>Supported production .NET (C#, ASP.NET) applications in real time, closing <strong>40+ tickets a month at 95% SLA</strong>.</li>
+            <li>Led client and incident calls for P1 and P2 issues: triaged, ran root cause analysis and kept stakeholders updated, resolving P1s within the 4-hour SLA.</li>
+            <li>Fixed production bugs and tuned .NET code and SQL, improving query performance by <strong>30%</strong>.</li>
+            <li>Automated recurring work with stored procedures, triggers and functions, cutting manual processing by <strong>40%</strong>.</li>
+            <li>Supported large data migrations with SSIS ETL workflows.</li>
+            <li>Mentored new joiners on the application stack, support runbooks and SQL troubleshooting.</li>
+            <li>Prototyped AI-assisted workflow automation that cut turnaround time by <strong>20%</strong>; delivered 95%+ of work on time.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-head"><h3>Construction business <span>· Owner</span></h3><span class="meta">2020 – 2022 · South India</span></div>
+          <ul class="points">
+            <li>Ran a construction business with about <strong>25 employees</strong> across several sites.</li>
+            <li>Moved invoicing and cross-site work tracking from paper to digital.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 class="label" id="projects"><b>04</b>Selected projects</h2>
+      <div class="side">
+        <div><h3>Thirdspace by Losh <span>· client platform</span></h3><p>Website and booking system for a Chennai social club, built in a week. Guests pay by UPI and see live spots left, with a waitlist once an event sells out. The organizer approves payments, sends WhatsApp confirmations and scans QR tickets at the door. Astro and Supabase (row-level security, Edge Functions); a database security audit went from 86 to about 96 out of 100.</p><a class="link" href="https://thirdspacebylosh.in/">thirdspacebylosh.in</a></div>
+        <div><h3>p12Vizha <span>· event platform</span></h3><p>Event registration platform built at the Meta Global AI Developer Hackathon. Organisations sign in with Google, build their own registration forms and take PayPal payments; webhooks confirm each payment, unpaid holds expire and confirmation emails go out. Next.js, TypeScript, Supabase with row-level security, Vitest.</p><a class="link" href="https://p12vizha.vercel.app/">p12vizha.vercel.app</a></div>
+        <div><h3>ThirdSpace Play <span>· client platform</span></h3><p>Ran a one-day badminton tournament of 103 matches on 5 courts. The schedule is generated so no player is on two courts at once, with group tables, knockouts and live court-side scoring. Automated tests cover the scheduling and scoring rules.</p><a class="link" href="https://tournament.pavithranm.in/">tournament.pavithranm.in</a></div>
+        <div><h3>Urban Air Quality Assistant <span>· GenAI app</span></h3><p>Ranked <strong>#68 of 57,420</strong> in PromptWars Challenge 6 (97.29/100). Gemini turns Google Air Quality API data into a daily plan for families; the AQI and cleanest hours are computed in code, and the model's answer is checked against them. 68 automated tests.</p></div>
+        <p class="more">More client work and case studies at pavithranm.in/projects.html</p>
+      </div>
     </section>
 
     <section aria-labelledby="education">
       <h2 class="label" id="education"><b>05</b>Education &amp; recognition</h2>
       <div class="two">
         <div>
-          <h3>B.Tech, Information Technology</h3>
+          <h3>MBA, AI and Data Science <span>· in progress</span></h3>
+          <p>Manipal University Jaipur · Expected 2028</p>
+          <h3 style="margin-top:1.6mm">B.Tech, Information Technology</h3>
           <p>KGiSL Institute of Technology, Coimbatore · 2019</p>
-          <h3 style="margin-top:1.4mm">Certifications</h3>
+          <h3 style="margin-top:1.6mm">Certifications</h3>
           <p>Infosys Certified MySQL Associate · Generative AI Professional · OpenChain Professional · Agile Developer</p>
         </div>
         <div>

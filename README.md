@@ -1,6 +1,6 @@
 # Pavithran M
 
-**Full Stack Developer · .NET & Angular · SQL Server**<br>
+**Full Stack .NET Developer · C# · ASP.NET Core · Angular · SQL Server**<br>
 Software Analyst at Agilysys · Chennai, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pavithranm.in-b74624?style=flat-square)](https://pavithranm.in/)
@@ -13,25 +13,28 @@ Software Analyst at Agilysys · Chennai, India
 
 ## About
 
-I’m a full-stack developer with 4+ years of experience building enterprise applications on .NET and SQL Server. At Agilysys I build features end to end for hospitality software: Angular front ends, ASP.NET Core Web APIs and SQL Server.
+Full Stack .NET Developer with 4.5+ years building and supporting enterprise applications on C#, ASP.NET Core, Angular and Microsoft SQL Server. At Agilysys I ship monthly feature enhancements to **Agilysys Spa**, a customer-facing booking application integrated with the Agilysys product suite, released through production CI/CD on **Azure, Jenkins and Rancher**. Before that, 3.5+ years of real-time production support at Infosys.
 
-My strongest ground is the data layer (query tuning, stored procedures, ETL), and I’m just as comfortable shaping a responsive, accessible interface. Outside the day job I design and build websites and small platforms for clients.
+I've led feature delivery, mentored junior developers and run client and incident calls, and earlier ran my own business with a 25-person team. I'm studying for an MBA in AI and Data Science, and I build booking and event platforms for clients on the side.
 
 ## Experience
 
 | Role | Company | Period | Highlights |
 | --- | --- | --- | --- |
-| Software Analyst | **Agilysys** | Dec 2025 – Present | Angular, ASP.NET Core Web API, SQL Server, Azure DevOps |
-| Technology Analyst | **Infosys** | Apr 2022 – Dec 2025 | 30% faster queries · 40% less manual processing · SSIS data migration |
+| Software Analyst (Full Stack .NET & Angular) | **Agilysys** | Dec 2025 – Present | .NET 10, Angular 20, SQL Server · monthly releases via Jenkins and Rancher on Azure · JMeter performance testing |
+| Technology Analyst | **Infosys** | Apr 2022 – Dec 2025 | 40+ tickets a month at 95% SLA · P1 incident calls · 30% faster queries · 40% less manual processing |
+| Owner | Construction business | 2020 – 2022 | Led ~25 people across sites in South India · digitalised invoicing and work tracking |
 
 ## Client work & products
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| **[ThirdSpace Play](https://tournament.pavithranm.in/)** | A platform that runs a full one-day badminton tournament: an automatic schedule for 103 matches on 5 courts, group tables, knockouts and live court-side scoring | JavaScript modules, scheduling algorithm, automated tests |
-| **[Frame OF Love](https://frameoflove.co.in/)** | Website for a Coimbatore wedding photography and film studio, with packages, films, a gallery and WhatsApp enquiries | Astro, WebP, WhatsApp deep links |
-| **[Smart Kids](https://smartkids.pavithranm.in/)** | Animated website for a children's skill development centre in Tiruchengode: a pencil rocket that launches into space, six programmes as planets, and WhatsApp booking | Astro, GSAP, Lenis, Cloudflare |
+| **[Thirdspace by Losh](https://thirdspacebylosh.in/)** | Event website and booking system for a Chennai social club: UPI bookings with live spots, an organizer dashboard that approves payments and sends WhatsApp confirmations, QR door check-in | Astro, Supabase (RLS, Edge Functions), GitHub Actions |
 | **[p12Vizha](https://p12vizha.vercel.app/)** | Event platform built at the Meta Global AI Developer Hackathon: organisations, custom registration forms, PayPal checkout, expiring holds and confirmation emails | Next.js, TypeScript, Supabase, PayPal, Vitest |
+| **[ThirdSpace Play](https://tournament.pavithranm.in/)** | Runs a full one-day badminton tournament: an automatic schedule for 103 matches on 5 courts, group tables, knockouts and live court-side scoring | JavaScript modules, scheduling algorithm, automated tests |
+| **Urban Air Quality Assistant** | GenAI assistant for winter smog. PromptWars Challenge 6: ranked #68 of 57,420 (97.29/100) | Gemini, Google Air Quality API, Supabase Edge Functions, 68 tests |
+| **[Smart Kids](https://smartkids.pavithranm.in/)** | Animated website for a children's skill development centre in Tiruchengode, with WhatsApp booking | Astro, GSAP, Lenis, Cloudflare |
+| **[Frame OF Love](https://frameoflove.co.in/)** | Website for a Coimbatore wedding photography and film studio, with packages, films, a gallery and WhatsApp enquiries | Astro, WebP, WhatsApp deep links |
 | **[pavithranm.in](https://pavithranm.in/)** | My portfolio: editorial design, light and dark themes, accessible, with a privacy-friendly visit counter | HTML, CSS, JavaScript, Supabase |
 
 Case studies: [pavithranm.in/projects.html](https://pavithranm.in/projects.html)
@@ -40,9 +43,10 @@ Case studies: [pavithranm.in/projects.html](https://pavithranm.in/projects.html)
 
 | Area | Tools |
 | --- | --- |
-| Backend | C#, ASP.NET Core Web API, .NET Framework, Entity Framework Core, REST API design |
+| Backend | C#, .NET 10, ASP.NET Core Web API, .NET Framework, Entity Framework Core, LINQ, REST API design |
 | Frontend | Angular, TypeScript, RxJS, React, Next.js, JavaScript, HTML, CSS, Astro, GSAP |
 | Data | SQL Server, Oracle, PL/SQL, T-SQL, MySQL, Supabase (Postgres), SSIS |
+| DevOps & Cloud | Azure, Azure DevOps, Jenkins, Rancher, containers, CI/CD, GitHub Actions |
 | Tools | Git, GitHub Actions, Azure DevOps, Visual Studio, VS Code, Postman, Jira |
 
 ## Recognition
@@ -51,6 +55,7 @@ Case studies: [pavithranm.in/projects.html](https://pavithranm.in/projects.html)
 - **GEM Award**, Infosys (2023, 2024)
 - **Insta Awards**, Infosys (2022, 2024, 2025)
 - **Rookie of the Quarter**, Infosys (2023)
+- **PromptWars Challenge 6**: rank #68 of 57,420 (2026)
 
 **Certifications:** Infosys Certified MySQL Associate · Generative AI Professional · OpenChain Professional · Agile Developer
 
